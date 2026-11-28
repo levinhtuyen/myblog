@@ -182,8 +182,8 @@ function slideArticles(direction: 'next' | 'prev') {
           class="h-auto"
         >
           <article class="group h-full">
-            <NuxtLink
-              :to="article._path"
+            <a
+              :href="article._path"
               class="flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900"
             >
               <div class="relative overflow-hidden">
@@ -223,7 +223,7 @@ function slideArticles(direction: 'next' | 'prev') {
                   {{ article.description }}
                 </p>
               </div>
-            </NuxtLink>
+            </a>
           </article>
         </SwiperSlide>
       </Swiper>

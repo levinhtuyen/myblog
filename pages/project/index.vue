@@ -73,14 +73,14 @@ const query: QueryBuilderParams = { path: '/post' }
             >
               <article v-for="feel in list" :key="feel._path">
                 <div class="leading-none mb-2 md:mb-2">
-                  <AwesomeLink
-                    :to="feel._path"
+                  <a
+                    :href="feel._path"
                     class="uppercase text-slate-500 text-[10px] hover:text-sky-600 dark:hover:text-sky-500"
-                    >My story</AwesomeLink
+                    >My story</a
                   >
                 </div>
-                <AwesomeLink
-                  :to="feel._path"
+                <a
+                  :href="feel._path"
                   class="group block relative rounded-lg bg-white border border-gray-200 overflow-hidden dark:bg-slate-800 dark:border-slate-800"
                 >
                   <img
@@ -92,14 +92,14 @@ const query: QueryBuilderParams = { path: '/post' }
                   <div
                     class="bg-black/10 absolute left-0 right-0 bottom-0 top-0 opacity-0 duration-200 transition-all group-hover:opacity-100"
                   ></div
-                ></AwesomeLink>
+                ></a>
                 <div class="mt-3 md:mr-2">
                   <div>
-                    <AwesomeLink
+                    <a
                       class="text-xl font-title hover:text-sky-600 dark:hover:text-sky-500"
-                      :to="feel._path"
+                      :href="feel._path"
                     >
-                      {{ feel.title }}</AwesomeLink
+                      {{ feel.title }}</a
                     >
                   </div>
                   <div

@@ -76,8 +76,8 @@ useHead({
                 :key="article._path"
                 class="flex flex-col items-center gap-4 md:flex-row lg:gap-6 shadow-xl rounded-lg p-4 dark:bg-gray-600"
               >
-                <AwesomeLink
-                  :to="article._path"
+                <a
+                  :href="article._path"
                   class="group relative block h-56 w-full shrink-0 self-start overflow-hidden rounded-lg bg-gray-100  shadow-lg md:h-24 md:w-24 lg:h-40 lg:w-40"
                 >
                   <img
@@ -88,7 +88,7 @@ useHead({
                     :alt="article.title"
                     :src="article.image"
                   />
-                </AwesomeLink>
+                </a>
 
                 <div class="flex flex-col gap-2">
                   <span class="text-sm text-gray-400">{{ article.date }}</span>
@@ -96,10 +96,10 @@ useHead({
                   <h2
                     class="text-xl font-bold text-gray-800 dark:text-gray-200"
                   >
-                    <AwesomeLink
-                      :to="article._path"
+                    <a
+                      :href="article._path"
                       class="transition duration-100 hover:text-rose-500 active:text-rose-600 line-clamp-1 dark:text-slate-100"
-                      >{{ article.title }}</AwesomeLink
+                      >{{ article.title }}</a
                     >
                   </h2>
 
@@ -108,10 +108,10 @@ useHead({
                   </p>
 
                   <div>
-                    <AwesomeLink
-                      :to="article._path"
+                    <a
+                      :href="article._path"
                       class="font-semibold text-rose-500 transition duration-100 hover:text-rose-600 active:text-rose-700"
-                      >Read more</AwesomeLink
+                      >Read more</a
                     >
                   </div>
                 </div>
