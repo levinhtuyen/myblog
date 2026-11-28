@@ -29,6 +29,7 @@
   ],
   "scripts": {
     "build": "nuxt build ./app",
+    "vercel-build": "NITRO_PRESET=vercel nuxt build ./app",
     "dev": "nuxt dev ./app --no-clear",
     "generate": "nuxt generate ./app",
     "preview": "nuxt preview ./app",

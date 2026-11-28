@@ -153,6 +153,9 @@ export default defineNuxtConfig({
   },
   nitro: {
     compressPublicAssets: true,
+    output: {
+      dir: process.env.NITRO_PRESET === 'vercel' ? '../.vercel/output' : undefined,
+    },
   },
   // todo: feat/localization
   // module::i18n
