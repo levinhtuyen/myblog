@@ -122,11 +122,11 @@ watch(route.name, () => {
                     <slot> {{ $t('myCV') }}</slot>
                   </NuxtLink>
                 </li>
+                <!-- ponytail: full reload avoids stale ContentList; restore NuxtLink after fixing client content refresh -->
                 <li class="ml-8">
-                  <NuxtLink
+                  <a
                     aria-current="page"
-                    tag="a"
-                    to="/feel"
+                    href="/feel"
                     alt="Lê Vĩnh Tuyến - Blog's của tôi"
                     class="router-link-active router-link-exact-active group text-sm hover:text-sky-600 flex items-center transition-all duration-200 dark:hover:text-sky-300 font-semibold"
                     :class="
@@ -136,14 +136,13 @@ watch(route.name, () => {
                     "
                   >
                     <slot> {{ $t('myStory') }}</slot>
-                  </NuxtLink>
+                  </a>
                 </li>
                 <li class="ml-8">
-                  <NuxtLink
+                  <a
                     aria-current="page"
-                    tag="a"
                     alt="Lê Vĩnh Tuyến - Blog's của tôi"
-                    to="/post"
+                    href="/post"
                     class="router-link-active router-link-exact-active group text-sm hover:text-sky-600 flex items-center transition-all duration-200 dark:hover:text-sky-300 font-semibold"
                     :class="
                       isActive === 'post' || isActive === 'post-slug'
@@ -152,7 +151,7 @@ watch(route.name, () => {
                     "
                   >
                     <slot>Blog</slot>
-                  </NuxtLink>
+                  </a>
                 </li>
               </ul>
             </div>
