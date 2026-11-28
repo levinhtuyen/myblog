@@ -36,7 +36,7 @@ const projects: ProjectCard[] = [
       'Free QR Code Generator with Logo and Custom Design Create custom QR codes for URL, text, map, Wifi, vCard, SMS, phone, and events. Add logos, colors, and frames, then download high-quality PNG, JPG, or SVG files.',
     image: '/images/project-2.png',
     alt: 'blog',
-    url: 'https://customqr.org/',
+    url: 'https://custom-qr-code-blush.vercel.app/',
     isExternal: true,
     cardClass: 'shadow-cla-violate bg-gradient-to-r from-pink-50 to-red-50',
     buttonClass:
@@ -49,8 +49,8 @@ const projects: ProjectCard[] = [
       "Lê Vĩnh Tuyến - Blog's của tôi - Để chút thương gửi vào trong gió, để chút buồn gửi vào trong tim...",
     image: '/images/project-1.png',
     alt: 'blog',
-    url: '/project/my-portfolio-and-blog',
-    isExternal: false,
+    url: 'https://levinhtuyen210-myblog.vercel.app/',
+    isExternal: true,
     cardClass: 'shadow-cla-pink bg-gradient-to-r from-fuchsia-50 to-pink-50',
     buttonClass:
       'bg-gradient-to-r from-fuchsia-300 to-pink-400 text-white shadow-cla-blue',
